@@ -2,6 +2,7 @@
   "version": 1,
   "initialized": true,
   "seen": [
+    "https://www.apple.com/ca/newsroom/2026/11/apple-unveils-all-new-red-collection-of-products/",
     "https://www.apple.com/ca/newsroom/2026/11/meet-the-2026-app-store-award-finalists/",
     "https://www.apple.com/ca/newsroom/2026/11/apple-podcasts-names-baby-this-is-keke-palmer-the-2026-show-of-the-year/",
     "https://www.apple.com/ca/newsroom/2026/11/apple-homeview-available-today/",
@@ -67,7 +68,7 @@
     "https://www.apple.com/ca/newsroom/2026/06/apple-intelligence-brings-powerful-ai-capabilities-into-everyday-experiences/"
   ],
   "etag": null,
-  "lastModified": "Wed, 18 Nov 2026 15:51:32 GMT",
-  "lastRun": "2026-11-30T13:00:28.878Z",
-  "lastSuccess": "2026-11-30T13:00:28.878Z"
+  "lastModified": "Mon, 30 Nov 2026 13:03:01 GMT",
+  "lastRun": "2026-11-30T13:10:16.387Z",
+  "lastSuccess": "2026-11-30T13:10:16.387Z"
 }
