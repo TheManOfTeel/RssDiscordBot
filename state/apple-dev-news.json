@@ -55,7 +55,6 @@
     "https://developer.apple.com/news/?id=q7tgn1rr",
     "https://developer.apple.com/news/?id=tu7pk9oy",
     "https://developer.apple.com/news/?id=yrrb45pw",
-    "https://developer.apple.com/news/?id=8t3j66i7",
     "https://developer.apple.com/news/?id=7lcnqgxp",
     "https://developer.apple.com/news/?id=qtzr82f0",
     "https://developer.apple.com/news/?id=sw8ldfjk",
@@ -152,6 +151,7 @@
     "https://developer.apple.com/news/?id=edbw1dhq",
     "https://developer.apple.com/news/?id=vhtdb937",
     "https://developer.apple.com/news/?id=iwvebnw2",
+    "https://developer.apple.com/news/?id=8t3j66i7",
     "https://developer.apple.com/news/?id=ek82tlh0",
     "https://developer.apple.com/news/?id=onjo01rj",
     "https://developer.apple.com/news/?id=nx3eotat",
@@ -175,7 +175,7 @@
     "https://developer.apple.com/news/?id=34m9vbvv"
   ],
   "etag": null,
-  "lastModified": "",
-  "lastRun": "2026-11-30T22:50:13.160Z",
-  "lastSuccess": "2026-11-30T22:50:13.160Z"
+  "lastModified": "Mon, 30 Nov 2026 22:13:02 GMT",
+  "lastRun": "2026-11-30T23:00:23.772Z",
+  "lastSuccess": "2026-11-30T23:00:23.772Z"
 }
