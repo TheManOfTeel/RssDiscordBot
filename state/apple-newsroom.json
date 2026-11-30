@@ -2,6 +2,8 @@
   "version": 1,
   "initialized": true,
   "seen": [
+    "https://www.apple.com/ca/newsroom/2026/11/apple-music-replay-launches-redesigned-highlight-reel-and-all-time-view/",
+    "https://www.apple.com/ca/newsroom/2026/11/apple-partnerships-expand-access-to-news-content-in-siri-ai-responses/",
     "https://www.apple.com/ca/newsroom/2026/11/apple-unveils-all-new-red-collection-of-products/",
     "https://www.apple.com/ca/newsroom/2026/11/meet-the-2026-app-store-award-finalists/",
     "https://www.apple.com/ca/newsroom/2026/11/apple-podcasts-names-baby-this-is-keke-palmer-the-2026-show-of-the-year/",
@@ -68,7 +70,7 @@
     "https://www.apple.com/ca/newsroom/2026/06/apple-intelligence-brings-powerful-ai-capabilities-into-everyday-experiences/"
   ],
   "etag": null,
-  "lastModified": "Mon, 30 Nov 2026 13:04:03 GMT",
-  "lastRun": "2026-11-30T15:30:19.521Z",
-  "lastSuccess": "2026-11-30T15:30:19.521Z"
+  "lastModified": "Mon, 30 Nov 2026 15:35:22 GMT",
+  "lastRun": "2026-11-30T15:40:14.270Z",
+  "lastSuccess": "2026-11-30T15:40:14.270Z"
 }
