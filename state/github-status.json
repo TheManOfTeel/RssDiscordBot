@@ -2,6 +2,7 @@
   "version": 1,
   "initialized": true,
   "seen": [
+    "https://www.githubstatus.com/incidents/r2ffm5ty5sfc",
     "https://www.githubstatus.com/incidents/6j7gctcffjyj",
     "https://www.githubstatus.com/incidents/q0dkk20h8d4g",
     "https://www.githubstatus.com/incidents/0fj57jwq889s",
@@ -54,8 +55,8 @@
     "https://www.githubstatus.com/incidents/93njd414rpbx",
     "https://www.githubstatus.com/incidents/qpfv5p86dmrl"
   ],
-  "etag": "W/\"a291099ded0b82dbc0a90b355fae9e5a\"",
+  "etag": "W/\"169b02f6af2c7135a58a1c45a02a2f08\"",
   "lastModified": null,
-  "lastRun": "2026-12-01T21:20:18.915Z",
-  "lastSuccess": "2026-12-01T21:20:18.915Z"
+  "lastRun": "2026-12-01T21:30:18.430Z",
+  "lastSuccess": "2026-12-01T21:30:18.430Z"
 }
