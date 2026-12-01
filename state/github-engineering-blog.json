@@ -2,6 +2,16 @@
   "version": 1,
   "initialized": true,
   "seen": [
+    "https://github.blog/more-agents-fewer-blind-spots-inside-github-copilot-code-review",
+    "https://github.blog/private-vulnerability-reporting-is-reshaping-open-source-security-on-github",
+    "https://github.blog/art-of-play-in-the-age-of-ai",
+    "https://github.blog/how-to-choose-the-next-safe-step-in-application-modernization",
+    "https://github.blog/these-are-the-gifts-developers-will-actually-want",
+    "https://github.blog/the-best-things-in-open-source-are-built-together",
+    "https://github.blog/maintainers-dont-need-more-ai-bug-reports-they-need-fixes",
+    "https://github.blog/building-the-agent-host-protocol-for-sessions-that-continue-across-devices",
+    "https://github.blog/github-availability-report-october-2026",
+    "https://github.blog/build-once-run-on-any-agent-a-practical-guide-to-agent-skills",
     "https://github.blog/?p=100309",
     "https://github.blog/?p=100002",
     "https://github.blog/?p=99628",
@@ -22,8 +32,8 @@
     "https://github.blog/?p=96052",
     "https://github.blog/?p=95074"
   ],
-  "etag": "W/\"79570b94cd87550b8f42a7e8f1d1adf6\"",
-  "lastModified": "Mon, 30 Nov 2026 23:06:03 GMT",
-  "lastRun": "2026-12-01T17:30:20.146Z",
-  "lastSuccess": "2026-12-01T17:30:20.146Z"
+  "etag": null,
+  "lastModified": null,
+  "lastRun": "2026-12-01T17:40:34.348Z",
+  "lastSuccess": "2026-12-01T17:40:34.348Z"
 }
