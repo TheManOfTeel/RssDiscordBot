@@ -2,6 +2,7 @@
   "version": 1,
   "initialized": true,
   "seen": [
+    "https://status.openai.com//incidents/01M8S0Z6V5Y4DN225ZCHTWNE3Z",
     "https://status.openai.com//incidents/01M8R1HB3Z8JBC95KCZCD4DBJA",
     "https://status.openai.com//incidents/01M8Q3A3E2TK4QGQPWT2TBS7YZ",
     "https://status.openai.com//incidents/01M8PEZ6ST0071XMVZ4067FTR0",
@@ -127,6 +128,6 @@
   ],
   "etag": null,
   "lastModified": null,
-  "lastRun": "2026-12-01T14:40:16.936Z",
-  "lastSuccess": "2026-12-01T14:40:16.936Z"
+  "lastRun": "2026-12-01T14:50:16.162Z",
+  "lastSuccess": "2026-12-01T14:50:16.162Z"
 }
