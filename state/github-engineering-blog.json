@@ -2,6 +2,7 @@
   "version": 1,
   "initialized": true,
   "seen": [
+    "https://github.blog/how-do-you-build-securely-when-ai-is-writing-more-of-the-code",
     "https://github.blog/more-agents-fewer-blind-spots-inside-github-copilot-code-review",
     "https://github.blog/private-vulnerability-reporting-is-reshaping-open-source-security-on-github",
     "https://github.blog/art-of-play-in-the-age-of-ai",
@@ -34,6 +35,6 @@
   ],
   "etag": null,
   "lastModified": null,
-  "lastRun": "2026-12-02T19:20:19.929Z",
-  "lastSuccess": "2026-12-02T19:20:19.929Z"
+  "lastRun": "2026-12-02T19:30:21.377Z",
+  "lastSuccess": "2026-12-02T19:30:21.377Z"
 }
