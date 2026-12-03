@@ -2,6 +2,7 @@
   "version": 1,
   "initialized": true,
   "seen": [
+    "https://developer.apple.com/news/?id=asa-winners-2026",
     "https://developer.apple.com/news/?id=vb753j92",
     "https://developer.apple.com/news/?id=4o5ie73a",
     "https://developer.apple.com/news/?id=oqng0zjk",
@@ -175,7 +176,7 @@
     "https://developer.apple.com/news/?id=34m9vbvv"
   ],
   "etag": null,
-  "lastModified": "Wed, 02 Dec 2026 17:38:42 GMT",
-  "lastRun": "2026-12-03T14:10:22.376Z",
-  "lastSuccess": "2026-12-03T14:10:22.376Z"
+  "lastModified": "Thu, 03 Dec 2026 14:11:20 GMT",
+  "lastRun": "2026-12-03T14:20:29.911Z",
+  "lastSuccess": "2026-12-03T14:20:29.911Z"
 }
