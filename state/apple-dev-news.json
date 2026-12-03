@@ -3,7 +3,6 @@
   "initialized": true,
   "seen": [
     "https://developer.apple.com/news/?id=asa-winners-2026",
-    "https://developer.apple.com/news/?id=vb753j92",
     "https://developer.apple.com/news/?id=4o5ie73a",
     "https://developer.apple.com/news/?id=oqng0zjk",
     "https://developer.apple.com/news/?id=jkykd58d",
@@ -150,6 +149,7 @@
     "https://developer.apple.com/news/?id=rcvik60x",
     "https://developer.apple.com/news/?id=t9ha5xqc",
     "https://developer.apple.com/news/?id=edbw1dhq",
+    "https://developer.apple.com/news/?id=vb753j92",
     "https://developer.apple.com/news/?id=vhtdb937",
     "https://developer.apple.com/news/?id=iwvebnw2",
     "https://developer.apple.com/news/?id=8t3j66i7",
@@ -176,7 +176,7 @@
     "https://developer.apple.com/news/?id=34m9vbvv"
   ],
   "etag": null,
-  "lastModified": "Thu, 03 Dec 2026 14:11:20 GMT",
-  "lastRun": "2026-12-03T16:50:16.585Z",
-  "lastSuccess": "2026-12-03T16:50:16.585Z"
+  "lastModified": "Thu, 03 Dec 2026 16:51:38 GMT",
+  "lastRun": "2026-12-03T17:00:23.513Z",
+  "lastSuccess": "2026-12-03T17:00:23.513Z"
 }
