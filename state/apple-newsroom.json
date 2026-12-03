@@ -2,6 +2,7 @@
   "version": 1,
   "initialized": true,
   "seen": [
+    "https://www.apple.com/ca/newsroom/2026/12/apple-reveals-the-winners-of-the-2026-app-store-awards/",
     "https://www.apple.com/ca/newsroom/2026/11/apple-podcasts-reveals-the-top-shows-of-2026-and-introduces-replay/",
     "https://www.apple.com/ca/newsroom/2026/11/apple-music-replay-launches-redesigned-highlight-reel-and-all-time-view/",
     "https://www.apple.com/ca/newsroom/2026/11/apple-partnerships-expand-access-to-news-content-in-siri-ai-responses/",
@@ -71,7 +72,7 @@
     "https://www.apple.com/ca/newsroom/2026/06/apple-intelligence-brings-powerful-ai-capabilities-into-everyday-experiences/"
   ],
   "etag": null,
-  "lastModified": "Mon, 30 Nov 2026 23:38:42 GMT",
-  "lastRun": "2026-12-03T14:00:28.020Z",
-  "lastSuccess": "2026-12-03T14:00:28.020Z"
+  "lastModified": "Thu, 03 Dec 2026 14:01:51 GMT",
+  "lastRun": "2026-12-03T14:10:21.863Z",
+  "lastSuccess": "2026-12-03T14:10:21.863Z"
 }
