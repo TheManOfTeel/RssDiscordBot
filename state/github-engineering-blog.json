@@ -2,6 +2,7 @@
   "version": 1,
   "initialized": true,
   "seen": [
+    "https://github.blog/copilot-fusion-1-among-coding-agents-at-one-third-the-cost",
     "https://github.blog/how-do-you-build-securely-when-ai-is-writing-more-of-the-code",
     "https://github.blog/more-agents-fewer-blind-spots-inside-github-copilot-code-review",
     "https://github.blog/private-vulnerability-reporting-is-reshaping-open-source-security-on-github",
@@ -35,6 +36,6 @@
   ],
   "etag": null,
   "lastModified": null,
-  "lastRun": "2026-12-07T17:00:31.081Z",
-  "lastSuccess": "2026-12-07T17:00:31.081Z"
+  "lastRun": "2026-12-07T17:10:18.132Z",
+  "lastSuccess": "2026-12-07T17:10:18.132Z"
 }
