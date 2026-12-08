@@ -2,6 +2,7 @@
   "version": 1,
   "initialized": true,
   "seen": [
+    "https://www.apple.com/ca/newsroom/2026/12/apple-arcade-unwraps-a-festive-holiday-surprise-for-sneaky-sasquatch/",
     "https://www.apple.com/ca/newsroom/2026/12/apple-reveals-the-winners-of-the-2026-app-store-awards/",
     "https://www.apple.com/ca/newsroom/2026/11/apple-podcasts-reveals-the-top-shows-of-2026-and-introduces-replay/",
     "https://www.apple.com/ca/newsroom/2026/11/apple-music-replay-launches-redesigned-highlight-reel-and-all-time-view/",
@@ -72,7 +73,7 @@
     "https://www.apple.com/ca/newsroom/2026/06/apple-intelligence-brings-powerful-ai-capabilities-into-everyday-experiences/"
   ],
   "etag": null,
-  "lastModified": "Thu, 03 Dec 2026 14:02:06 GMT",
-  "lastRun": "2026-12-08T15:00:22.701Z",
-  "lastSuccess": "2026-12-08T15:00:22.701Z"
+  "lastModified": "Tue, 08 Dec 2026 15:04:23 GMT",
+  "lastRun": "2026-12-08T15:10:21.538Z",
+  "lastSuccess": "2026-12-08T15:10:21.538Z"
 }
