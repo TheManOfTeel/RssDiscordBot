@@ -2,6 +2,7 @@
   "version": 1,
   "initialized": true,
   "seen": [
+    "https://devblogs.microsoft.com/dotnet/?p=61404",
     "https://devblogs.microsoft.com/dotnet/?p=61381",
     "https://devblogs.microsoft.com/dotnet/?p=61359",
     "https://devblogs.microsoft.com/dotnet/?p=61302",
@@ -48,8 +49,8 @@
     "https://devblogs.microsoft.com/dotnet/?p=60537",
     "https://devblogs.microsoft.com/dotnet/?p=60526"
   ],
-  "etag": "W/\"10bebaacb41190726756949d19096611\"",
-  "lastModified": "Tue, 08 Dec 2026 22:27:11 GMT",
-  "lastRun": "2026-12-08T22:30:17.319Z",
-  "lastSuccess": "2026-12-08T22:30:17.319Z"
+  "etag": "W/\"ae05297078f1f983bbee2841f4f0fda5\"",
+  "lastModified": "Tue, 08 Dec 2026 22:35:09 GMT",
+  "lastRun": "2026-12-08T22:40:15.158Z",
+  "lastSuccess": "2026-12-08T22:40:15.158Z"
 }
