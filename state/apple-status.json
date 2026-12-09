@@ -2,7 +2,6 @@
   "version": 1,
   "initialized": true,
   "seen": [
-    "apple-status-incident:30a348a76527245e728bb893c74d0991",
     "apple-status:20eb6a8c71699db56160076a48b65397",
     "apple-status-state:295f672598fce74a27037c45db5b973b",
     "apple-status:01ee7d1903017dc69d9aa68e4f5a3a57",
@@ -17,6 +16,7 @@
     "apple-status-state:2bff1c8c4df97348cbc1fffe809751be",
     "apple-status:03b99522e35cd882f4dc301b012c808c",
     "apple-status-state:7864653b87a480ced1f557443df06fe7",
+    "apple-status-incident:30a348a76527245e728bb893c74d0991",
     "apple-status:52db56003364c78c2a51ce56392ea155",
     "apple-status:b0ca102d94e38342bc42687d2271a45d",
     "apple-status:19a82a8352624fef567f318555f7f80f",
@@ -372,6 +372,6 @@
   ],
   "etag": "W/\"8117-1796837385392\"",
   "lastModified": "Wed, 09 Dec 2026 17:29:45 GMT",
-  "lastRun": "2026-12-09T17:40:16.639Z",
-  "lastSuccess": "2026-12-09T17:40:16.639Z"
+  "lastRun": "2026-12-09T17:50:14.356Z",
+  "lastSuccess": "2026-12-09T17:50:14.356Z"
 }
