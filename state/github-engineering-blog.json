@@ -2,6 +2,7 @@
   "version": 1,
   "initialized": true,
   "seen": [
+    "https://github.blog/2026-12-10-12-years-of-the-github-security-bug-bounty-program",
     "https://github.blog/secure-your-repository-in-two-minutes-gh-secure",
     "https://github.blog/copilot-fusion-1-among-coding-agents-at-one-third-the-cost",
     "https://github.blog/how-do-you-build-securely-when-ai-is-writing-more-of-the-code",
@@ -37,6 +38,6 @@
   ],
   "etag": null,
   "lastModified": null,
-  "lastRun": "2026-12-09T17:10:17.251Z",
-  "lastSuccess": "2026-12-09T17:10:17.251Z"
+  "lastRun": "2026-12-09T17:20:18.132Z",
+  "lastSuccess": "2026-12-09T17:20:18.132Z"
 }
