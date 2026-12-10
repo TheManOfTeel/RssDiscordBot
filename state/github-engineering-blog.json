@@ -2,6 +2,7 @@
   "version": 1,
   "initialized": true,
   "seen": [
+    "https://github.blog/update-on-the-may-2026-github-security-incident",
     "https://github.blog/github-availability-report-november-2026",
     "https://github.blog/podcast-from-algoraves-to-quantum-computing",
     "https://github.blog/2026-12-10-12-years-of-the-github-security-bug-bounty-program",
@@ -40,6 +41,6 @@
   ],
   "etag": null,
   "lastModified": null,
-  "lastRun": "2026-12-10T22:10:15.813Z",
-  "lastSuccess": "2026-12-10T22:10:15.813Z"
+  "lastRun": "2026-12-10T22:20:20.258Z",
+  "lastSuccess": "2026-12-10T22:20:20.258Z"
 }
