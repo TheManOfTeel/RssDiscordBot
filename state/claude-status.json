@@ -2,6 +2,7 @@
   "version": 1,
   "initialized": true,
   "seen": [
+    "https://status.claude.com/incidents/ny2cxjf1b0hr",
     "https://status.claude.com/incidents/9hy5kp9hjyd2",
     "https://status.claude.com/incidents/ghh37vs48662",
     "https://status.claude.com/incidents/fm226sc92blq",
@@ -48,8 +49,8 @@
     "https://status.claude.com/incidents/2pt83vlkk7x7",
     "https://status.claude.com/incidents/461yvfrzpwtt"
   ],
-  "etag": "W/\"0637cff62a269e8616cf6c6e00cea170\"",
+  "etag": "W/\"c1d95d7467a2a9a722054e0e737921a3\"",
   "lastModified": null,
-  "lastRun": "2026-12-11T00:40:16.641Z",
-  "lastSuccess": "2026-12-11T00:40:16.641Z"
+  "lastRun": "2026-12-11T00:50:18.720Z",
+  "lastSuccess": "2026-12-11T00:50:18.720Z"
 }
