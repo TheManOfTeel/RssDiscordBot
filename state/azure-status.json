@@ -1,9 +1,11 @@
 {
   "version": 1,
   "initialized": true,
-  "seen": [],
+  "seen": [
+    "azure-storage-experiencing-issues-across-multiple-regions"
+  ],
   "etag": null,
-  "lastModified": "Sun, 13 Dec 2026 18:50:00 GMT",
-  "lastRun": "2026-12-13T18:50:22.444Z",
-  "lastSuccess": "2026-12-13T18:50:22.444Z"
+  "lastModified": "Sun, 13 Dec 2026 19:00:00 GMT",
+  "lastRun": "2026-12-13T19:00:50.842Z",
+  "lastSuccess": "2026-12-13T19:00:50.842Z"
 }
