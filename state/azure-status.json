@@ -2,10 +2,11 @@
   "version": 1,
   "initialized": true,
   "seen": [
+    "active-azure-dns",
     "azure-storage-experiencing-issues-across-multiple-regions"
   ],
   "etag": null,
-  "lastModified": "Mon, 14 Dec 2026 14:30:00 GMT",
-  "lastRun": "2026-12-14T14:30:19.580Z",
-  "lastSuccess": "2026-12-14T14:30:19.580Z"
+  "lastModified": "Mon, 14 Dec 2026 14:40:00 GMT",
+  "lastRun": "2026-12-14T14:40:19.568Z",
+  "lastSuccess": "2026-12-14T14:40:19.568Z"
 }
