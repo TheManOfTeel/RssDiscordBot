@@ -2,6 +2,7 @@
   "version": 1,
   "initialized": true,
   "seen": [
+    "https://developer.apple.com/news/migrate-users-with-app-replacement",
     "https://developer.apple.com/news/?id=z7a901rb",
     "https://developer.apple.com/news/?id=asa-winners-2026",
     "https://developer.apple.com/news/?id=4o5ie73a",
@@ -177,7 +178,7 @@
     "https://developer.apple.com/news/?id=34m9vbvv"
   ],
   "etag": null,
-  "lastModified": "Mon, 14 Dec 2026 19:05:31 GMT",
-  "lastRun": "2026-12-14T19:20:16.820Z",
-  "lastSuccess": "2026-12-14T19:20:16.820Z"
+  "lastModified": "Mon, 14 Dec 2026 19:23:42 GMT",
+  "lastRun": "2026-12-14T19:30:17.285Z",
+  "lastSuccess": "2026-12-14T19:30:17.285Z"
 }
