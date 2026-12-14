@@ -223,6 +223,19 @@ test('release grouping happens before batch bullet formatting', () => {
   );
 });
 
+test('summarized batch titles remain one bullet each despite sentence punctuation or ellipses', () => {
+  assert.equal(
+    mentionContent(
+      {},
+      'Wild finishes reshape the NFL playoff race; inside the latest coaching carousel drama. Plus more.\nCover 32: Time to buy Shedeur Sanders? Week 14 game balls… and biggest gaffes.',
+      true,
+      false,
+      CONTENT_STYLE.BULLETED
+    ),
+    '• Wild finishes reshape the NFL playoff race; inside the latest coaching carousel drama. Plus more.\n• Cover 32: Time to buy Shedeur Sanders? Week 14 game balls… and biggest gaffes.'
+  );
+});
+
 test('notification content can exceed 400 characters but stays within Discord limits', () => {
   const body = 'This update adds useful details. '.repeat(30);
   const single = mentionContent({}, `Major update\n${body}`, false, false, CONTENT_STYLE.PLAIN);

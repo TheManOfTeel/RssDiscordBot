@@ -365,7 +365,7 @@ export function mentionContent({ roles = [], users = [], text = '' } = {}, summa
     }
   }
 
-  if (summarize && !isReleaseFeed) {
+  if (summarize && !isReleaseFeed && contentStyle !== CONTENT_STYLE.BULLETED) {
     const totalSentencesCount = splitSentences(formattedSummary).length;
     const calculatedBounds = totalSentencesCount <= 1 ? 1 : Math.min(totalSentencesCount, 4);
     formattedSummary = algorithmicSummarize(formattedSummary, calculatedBounds);
