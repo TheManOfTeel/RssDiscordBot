@@ -2,6 +2,12 @@
   "version": 1,
   "initialized": true,
   "seen": [
+    "https://developer.apple.com/news/releases/release-20261215f/",
+    "https://developer.apple.com/news/releases/release-20261215e/",
+    "https://developer.apple.com/news/releases/release-20261215d/",
+    "https://developer.apple.com/news/releases/release-20261215c/",
+    "https://developer.apple.com/news/releases/release-20261215b/",
+    "https://developer.apple.com/news/releases/release-20261215a/",
     "https://developer.apple.com/news/releases/release-20261214i/",
     "https://developer.apple.com/news/releases/release-20261214h/",
     "https://developer.apple.com/news/releases/release-20261214g/",
@@ -470,7 +476,7 @@
     "https://developer.apple.com/news/releases/?id=08172026h"
   ],
   "etag": null,
-  "lastModified": "Mon, 14 Dec 2026 23:02:18 GMT",
-  "lastRun": "2026-12-15T18:10:14.924Z",
-  "lastSuccess": "2026-12-15T18:10:14.924Z"
+  "lastModified": "Tue, 15 Dec 2026 18:13:04 GMT",
+  "lastRun": "2026-12-15T18:20:15.226Z",
+  "lastSuccess": "2026-12-15T18:20:15.226Z"
 }
