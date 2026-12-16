@@ -2,6 +2,7 @@
   "version": 1,
   "initialized": true,
   "seen": [
+    "https://www.apple.com/ca/newsroom/2026/12/apple-home-collection-available-starting-today/",
     "https://www.apple.com/ca/newsroom/2026/12/apple-music-introduces-selfie-sing/",
     "https://www.apple.com/ca/newsroom/2026/12/apple-expands-siri-ai-to-be-even-more-helpful-with-27-3-software-updates/",
     "https://www.apple.com/ca/newsroom/2026/12/things-to-try-with-siri-ai/",
@@ -77,7 +78,7 @@
     "https://www.apple.com/ca/newsroom/2026/06/apple-intelligence-brings-powerful-ai-capabilities-into-everyday-experiences/"
   ],
   "etag": null,
-  "lastModified": "Wed, 16 Dec 2026 14:00:47 GMT",
-  "lastRun": "2026-12-16T14:10:13.185Z",
-  "lastSuccess": "2026-12-16T14:10:13.185Z"
+  "lastModified": "Wed, 16 Dec 2026 14:01:56 GMT",
+  "lastRun": "2026-12-16T14:20:14.174Z",
+  "lastSuccess": "2026-12-16T14:20:14.174Z"
 }
