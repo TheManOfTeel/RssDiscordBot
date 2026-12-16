@@ -2,6 +2,7 @@
   "version": 1,
   "initialized": true,
   "seen": [
+    "https://github.blog/how-to-use-evals-to-make-github-copilot-more-effective",
     "https://github.blog/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks",
     "https://github.blog/update-on-the-may-2026-github-security-incident",
     "https://github.blog/github-availability-report-november-2026",
@@ -42,6 +43,6 @@
   ],
   "etag": null,
   "lastModified": null,
-  "lastRun": "2026-12-16T17:40:17.493Z",
-  "lastSuccess": "2026-12-16T17:40:17.493Z"
+  "lastRun": "2026-12-16T17:50:16.171Z",
+  "lastSuccess": "2026-12-16T17:50:16.171Z"
 }
