@@ -2,6 +2,7 @@
   "version": 1,
   "initialized": true,
   "seen": [
+    "https://www.apple.com/ca/newsroom/2026/12/watch-the-2026-mls-cup-live-on-apple-tv/",
     "https://www.apple.com/ca/newsroom/2026/12/apple-home-collection-available-starting-today/",
     "https://www.apple.com/ca/newsroom/2026/12/apple-music-introduces-selfie-sing/",
     "https://www.apple.com/ca/newsroom/2026/12/apple-expands-siri-ai-to-be-even-more-helpful-with-27-3-software-updates/",
@@ -78,7 +79,7 @@
     "https://www.apple.com/ca/newsroom/2026/06/apple-intelligence-brings-powerful-ai-capabilities-into-everyday-experiences/"
   ],
   "etag": null,
-  "lastModified": "Wed, 16 Dec 2026 14:01:56 GMT",
-  "lastRun": "2026-12-17T15:00:18.324Z",
-  "lastSuccess": "2026-12-17T15:00:18.324Z"
+  "lastModified": "Thu, 17 Dec 2026 15:02:17 GMT",
+  "lastRun": "2026-12-17T15:10:14.018Z",
+  "lastSuccess": "2026-12-17T15:10:14.018Z"
 }
