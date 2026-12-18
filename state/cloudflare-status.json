@@ -2,6 +2,7 @@
   "version": 1,
   "initialized": true,
   "seen": [
+    "https://www.cloudflarestatus.com/incidents/2m7q8p369qhi",
     "https://www.cloudflarestatus.com/incidents/yjleq6nkou95",
     "https://www.cloudflarestatus.com/incidents/kd9clyqk8rp5",
     "https://www.cloudflarestatus.com/incidents/p99730j8ttvg",
@@ -190,7 +191,7 @@
     "https://www.cloudflarestatus.com/incidents/lhdg2tq46faq"
   ],
   "etag": null,
-  "lastModified": "Fri, 18 Dec 2026 05:26:09 GMT",
-  "lastRun": "2026-12-18T06:30:24.722Z",
-  "lastSuccess": "2026-12-18T06:30:24.722Z"
+  "lastModified": "Fri, 18 Dec 2026 06:37:29 GMT",
+  "lastRun": "2026-12-18T06:40:20.852Z",
+  "lastSuccess": "2026-12-18T06:40:20.852Z"
 }
