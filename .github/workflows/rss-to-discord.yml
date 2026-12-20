@@ -43,6 +43,7 @@ jobs:
 
       - uses: actions/checkout@v6
         with:
+          ref: main
           token: ${{ steps.app-token.outputs.token }}
 
       - uses: actions/setup-node@v6
