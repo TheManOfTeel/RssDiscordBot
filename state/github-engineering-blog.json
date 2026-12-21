@@ -2,6 +2,7 @@
   "version": 1,
   "initialized": true,
   "seen": [
+    "https://github.blog/these-are-the-copilot-skills-github-employees-use-every-day",
     "https://github.blog/adding-custom-codeql-queries-to-code-scanning",
     "https://github.blog/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day",
     "https://github.blog/how-to-use-evals-to-make-github-copilot-more-effective",
@@ -45,6 +46,6 @@
   ],
   "etag": null,
   "lastModified": null,
-  "lastRun": "2026-12-21T16:00:26.679Z",
-  "lastSuccess": "2026-12-21T16:00:26.679Z"
+  "lastRun": "2026-12-21T16:10:41.625Z",
+  "lastSuccess": "2026-12-21T16:10:41.625Z"
 }
