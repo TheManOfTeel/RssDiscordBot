@@ -2,6 +2,7 @@
   "version": 1,
   "initialized": true,
   "seen": [
+    "https://developer.apple.com/news/high-frequency-inside-the-ever-evolving-world-of-wuthering-waves",
     "https://developer.apple.com/news/?id=35iax50x",
     "https://developer.apple.com/news/get-ready-with-latest-beta-27-4",
     "https://developer.apple.com/news/scale-subscriptions-with-group-purchases",
@@ -181,7 +182,7 @@
     "https://developer.apple.com/news/?id=34m9vbvv"
   ],
   "etag": null,
-  "lastModified": "Tue, 22 Dec 2026 15:00:19 GMT",
-  "lastRun": "2026-12-23T00:50:17.265Z",
-  "lastSuccess": "2026-12-23T00:50:17.265Z"
+  "lastModified": "Wed, 23 Dec 2026 00:58:16 GMT",
+  "lastRun": "2026-12-23T01:00:46.931Z",
+  "lastSuccess": "2026-12-23T01:00:46.931Z"
 }
