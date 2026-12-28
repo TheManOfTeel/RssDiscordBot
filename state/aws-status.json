@@ -2,6 +2,7 @@
   "version": 1,
   "initialized": true,
   "seen": [
+    "https://status.aws.amazon.com/#connect-eu-central-1_1798477631",
     "https://status.aws.amazon.com/#connect-eu-central-1_1798472796",
     "https://status.aws.amazon.com/#connect-eu-central-1_1798471159",
     "https://status.aws.amazon.com/#connect-eu-central-1_1798467283",
@@ -61,8 +62,8 @@
     "https://status.aws.amazon.com/#ec2-us-west-2_1794007152",
     "https://status.aws.amazon.com/#ec2-us-west-2_1794005465"
   ],
-  "etag": "\"b8c8f88ee8c3fe94e68e65dfb92ba7aa\"",
-  "lastModified": "Mon, 28 Dec 2026 16:59:36 GMT",
-  "lastRun": "2026-12-28T17:00:28.187Z",
-  "lastSuccess": "2026-12-28T17:00:28.187Z"
+  "etag": "\"fcd7308d7dd8f1e0ef635cdec1699255\"",
+  "lastModified": "Mon, 28 Dec 2026 17:09:36 GMT",
+  "lastRun": "2026-12-28T17:10:21.230Z",
+  "lastSuccess": "2026-12-28T17:10:21.230Z"
 }
