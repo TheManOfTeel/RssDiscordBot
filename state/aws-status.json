@@ -59,8 +59,8 @@
     "https://status.aws.amazon.com/#ec2-us-west-2_1794007152",
     "https://status.aws.amazon.com/#ec2-us-west-2_1794005465"
   ],
-  "etag": "\"796cf075893fc62496266ffedba381b4\"",
-  "lastModified": "Mon, 28 Dec 2026 14:49:36 GMT",
-  "lastRun": "2026-12-28T14:50:34.789Z",
-  "lastSuccess": "2026-12-28T14:50:34.789Z"
+  "etag": "\"86ca0fcb58752b66738addf4580d72e3\"",
+  "lastModified": "Mon, 28 Dec 2026 14:59:36 GMT",
+  "lastRun": "2026-12-28T15:00:24.975Z",
+  "lastSuccess": "2026-12-28T15:00:24.975Z"
 }
