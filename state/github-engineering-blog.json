@@ -2,6 +2,7 @@
   "version": 1,
   "initialized": true,
   "seen": [
+    "https://github.blog/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong",
     "https://github.blog/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack",
     "https://github.blog/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream",
     "https://github.blog/highlights-from-git-2-98",
@@ -49,6 +50,6 @@
   ],
   "etag": null,
   "lastModified": null,
-  "lastRun": "2026-12-29T16:00:28.280Z",
-  "lastSuccess": "2026-12-29T16:00:28.280Z"
+  "lastRun": "2026-12-29T16:10:21.152Z",
+  "lastSuccess": "2026-12-29T16:10:21.152Z"
 }
